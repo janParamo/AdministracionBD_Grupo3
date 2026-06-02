@@ -1,0 +1,3 @@
+SELECT DB_NAME();
+SELECT @@SERVERNAME;
+SELECT name FROM sys.databases;
